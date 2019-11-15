@@ -56,8 +56,7 @@ If there is a relation between the amount of time for people to sleep and workin
 _Figure 1._ This graphics shows the percentage of adults that report sleep at least 7 hours in a 24 hours period. We plan to create a information visualization that shows the sleep time summary of each county. (Source: STAT) [3]
 
 
-
-![Percent Change in Real GDP by Metropolintan Area,2017](111572822943_.pic_hd.jpg)
+[[https://github.com/YilongC/Sleep-and-worth/blob/master/Project%20proposal/131572822976_.pic_hd.jpg]]
 
 _Figure 2._ This graphics shows the percentage change of GDP of some cities in United States 2017. We are aiming to make a similar information visualizations that would show the GDP summary by counties in order to explore the relationship between the sleep time and the local GDP. (Source: BEA) [4]
 
