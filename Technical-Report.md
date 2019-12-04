@@ -1,6 +1,6 @@
 # Technical Report
-1.0 Introduction
-*
+## 1.0 Introduction
+
 * #### 1.1 **Problem situation.**
     * The majority of the professionals working in the United States is deprived of sleep and many  companies have working policy such as the maximum working hours for a day each persons.  And ethically saying, a human certainly has a minimum hour of sleeping to perform well during a day.*
     * Insufficient sleep among students would result in a variety of health-risk behaviors and also poor academic performance. Therefore, we assume that insufficient sleep among workers would influence working efficiency. The Fair Labor Standards Act protects workers to have the enough time to relax and get enough sleep. Workers who suffer from overtime work protest for their right. Some workers also work over day and night to finish their work and get extra revenues. Therefore, we want to find out the most suitable time for workers to maximize their working efficiency. Moreover, we want to help industries to establish some sorts of working-relaxing rules based on our project to further improve overall quality of industries and generate more profits.
